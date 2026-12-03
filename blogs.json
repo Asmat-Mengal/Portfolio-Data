@@ -6,7 +6,8 @@
     "category": "Spring Boot",
     "date": "2025-01-15",
     "readTime": "5 min read",
-    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80"
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80",
+    "contentUrl": "https://raw.githubusercontent.com/Asmat-Mengal/Portfolio-Data/main/posts/thin-spring-boot-controllers.md"
   },
   {
     "id": "how-i-scope-a-project",
@@ -15,7 +16,8 @@
     "category": "Career",
     "date": "2025-02-10",
     "readTime": "5 min read",
-    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80"
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80",
+    "contentUrl": "https://raw.githubusercontent.com/Asmat-Mengal/Portfolio-Data/main/posts/how-i-scope-a-project.md"
   },
   {
     "id": "server-components-nextjs",
@@ -24,6 +26,7 @@
     "category": "React",
     "date": "2025-03-05",
     "readTime": "6 min read",
-    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&q=80"
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&q=80",
+    "contentUrl": "https://raw.githubusercontent.com/Asmat-Mengal/Portfolio-Data/main/posts/server-components-nextjs.md"
   }
 ]
