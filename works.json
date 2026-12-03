@@ -1,45 +1,97 @@
 [
   {
-    "id": "pulse-finance",
-    "title": "Pulse Finance Dashboard",
-    "category": "Web Application",
-    "client": "Vertex Finance",
-    "description": "A financial analytics platform for tracking business performance.",
-    "shortDescription": "Interactive dashboard with charts, analytics, and financial insights.",
-    "fullDescription": "Pulse Finance provides companies with real-time financial monitoring tools. It includes revenue tracking, analytics reports, account management, and visual data representation.",
-    
-    "technologies": ["React", "Next.js", "Node.js", "PostgreSQL"],
-    "features": ["Analytics dashboard", "Revenue tracking", "Data visualization", "Export reports"],
-    "stats": {
-      "downloads": "8K+",
-      "rating": "4.7/5",
-      "users": "4K+",
-      "completion": "95%"
-    },
+    "id": "sample-web-app",
+    "title": "Inventory Dashboard",
+    "category": "Web App",
+    "description": "A single dashboard that replaces scattered spreadsheets with one reliable system for orders, stock, and reports.",
+    "shortDescription": "A custom dashboard built with React and Spring Boot that gives a small team one source of truth for daily operations.",
+    "fullDescription": "A web application that brings orders, stock, and reporting into one system. The backend is Spring Boot with PostgreSQL, and the front end is a React app styled with Tailwind CSS.",
+    "problem": "The team tracked orders and stock across spreadsheets and chat messages, so no one was sure which version was correct. Small errors turned into delays, and staff spent time checking data instead of serving customers.",
+    "approach": "I mapped how an order moves from request to delivery, and that map became the data model. I built the backend in Spring Boot with PostgreSQL, shipped in small releases, and shaped every screen around the three tasks the team does most often.",
+    "outcome": "The team works from one system instead of several spreadsheets. Orders are easier to find, stock levels are clearer, and staff needed very little training because the screens follow their existing workflow.",
+    "features": [
+      "Live order and stock tracking",
+      "Role-based access for staff and owners",
+      "Search and filters that find records fast",
+      "Exportable reports",
+      "Responsive layout on every device"
+    ],
+    "stats": { "Screens": "8", "Build time": "6 weeks" },
+    "images": [
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80",
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80",
+      "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=1600&q=80"
+    ],
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80",
     "liveLink": "https://example.com",
-    "github": "https://github.com/example/pulse-finance",
-    "year": "2024"
+    "github": "https://github.com/Asmat-Mengal",
+    "year": "2025",
+    "client": "Sample Client",
+    "role": "Full stack developer",
+    "technologies": ["React", "Spring Boot", "PostgreSQL", "Tailwind CSS"],
+    "tags": ["dashboard", "full-stack", "sample"]
   },
   {
-    "id": "luxe-commerce",
-    "title": "Luxe Commerce",
-    "category": "E-Commerce",
-    "client": "Luxe Retail",
-    "description": "A premium online shopping experience for modern brands.",
-    "shortDescription": "A luxury e-commerce platform focused on speed and conversion.",
-    "fullDescription": "Luxe Commerce is a scalable shopping platform featuring product management, secure payments, customer accounts, and optimized checkout experiences.",
-
-    
-    "technologies": ["React", "Tailwind CSS", "Stripe", "MongoDB"],
-    "features": ["Product catalog", "Shopping cart", "Payment system", "Order tracking"],
-    "stats": {
-      "downloads": "18K+",
-      "rating": "4.8/5",
-      "users": "9K+",
-      "completion": "92%"
-    },
-    "liveLink": "https://example.com",
-    "github": "https://github.com/example/luxe-commerce",
-    "year": "2025"
+    "id": "sample-mobile-app",
+    "title": "Booking App",
+    "category": "Mobile App",
+    "description": "A Flutter app that lets customers handle routine requests from their phone, so staff spend less time answering the same questions.",
+    "shortDescription": "A Flutter app backed by a small Node.js API and MongoDB, built so one codebase serves Android and iOS.",
+    "fullDescription": "A mobile app that moves routine customer requests from phone calls into a simple self-service flow. One Flutter codebase serves both platforms, and the backend is a small Node.js API with MongoDB.",
+    "problem": "Customers waited for replies, and staff repeated the same answers all day. The client wanted a simple mobile app that let customers complete routine requests themselves, on Android and iOS, without a large development budget.",
+    "approach": "I chose Flutter so one codebase could serve both platforms. I designed the core screens first and tested them on paper before writing code, then built a short path to the main action with as few taps as possible.",
+    "outcome": "Customers can complete routine requests without waiting for a reply. Staff handle fewer repeat questions and focus on harder requests.",
+    "features": [
+      "Sign in with phone or email",
+      "Short flow to complete a request",
+      "Push notifications for status updates",
+      "Request history in one list",
+      "One codebase for Android and iOS"
+    ],
+    "stats": { "Platforms": "2", "Build time": "8 weeks" },
+    "images": [
+      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1000&q=80",
+      "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1000&q=80",
+      "https://images.unsplash.com/photo-1526498460520-4c246339dccb?w=1000&q=80"
+    ],
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=80",
+    "liveLink": "",
+    "github": "https://github.com/Asmat-Mengal",
+    "year": "2025",
+    "client": "Sample Client",
+    "role": "Mobile and backend developer",
+    "technologies": ["Flutter", "Node.js", "MongoDB"],
+    "tags": ["mobile", "cross-platform", "sample"]
+  },
+  {
+    "id": "sample-desktop-automation",
+    "title": "Batch Automation Tool",
+    "category": "Desktop",
+    "description": "A desktop tool that automates a repetitive weekly routine and flags unusual items for a person to review.",
+    "shortDescription": "A Java desktop app that automates a repetitive batch process and adds an AI-assisted review step for messy input.",
+    "fullDescription": "A desktop application that automates a repetitive routine. Fixed rules handle the routine steps, and an AI-assisted check flags unusual items for a person to review.",
+    "problem": "The team repeated the same task by hand every week. The work was slow, dull, and easy to get wrong. A single mistake meant redoing the whole batch, and the team needed a tool that ran locally without depending on a stable internet connection.",
+    "approach": "I watched the manual process first and wrote down every step, then separated the fixed steps from the ones that need a decision. Fixed steps became automated. For messy input, I added an AI-assisted check that flags problems for a person to review.",
+    "outcome": "The team runs the routine with a few clicks instead of working through it by hand. Errors are caught earlier, and people spend their time reviewing results rather than producing them.",
+    "features": [
+      "One-click run for the full routine",
+      "AI-assisted review of unusual items",
+      "Activity log for every automated action",
+      "Works offline on the team's computers",
+      "Simple installer and short setup guide"
+    ],
+    "stats": { "Time saved": "70%", "Build time": "4 weeks" },
+    "images": [
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80",
+      "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1600&q=80"
+    ],
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80",
+    "liveLink": "",
+    "github": "https://github.com/Asmat-Mengal",
+    "year": "2024",
+    "client": "Sample Client",
+    "role": "Developer",
+    "technologies": ["Java", "AI automation"],
+    "tags": ["desktop", "automation", "sample"]
   }
 ]
