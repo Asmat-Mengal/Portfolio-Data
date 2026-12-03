@@ -52,4 +52,14 @@ After discovery I send a short summary. It contains:
 
 I keep it short on purpose. A summary people actually read protects both sides better than a long document no one opens.
 
-> A clear no today is kinder than a vague yes that
+> A clear no today is kinder than a vague yes that becomes a problem later.
+
+## Why I work this way
+
+Building for other people taught me that unclear expectations cause more trouble than hard code. Scoping is how I turn a vague idea into a plan we can both check.
+
+It does not remove every surprise. It removes the avoidable ones.
+
+## Your next step
+
+If you have an idea and want help turning it into a scoped plan, send me a short message. I will reply with questions, not a sales pitch. A first discovery call usually takes twenty minutes. You can [reach me here](/contact).
