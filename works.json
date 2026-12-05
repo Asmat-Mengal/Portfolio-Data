@@ -66,7 +66,7 @@
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Node.js", "MongoDB", "Recharts"],
     "tags": ["finance", "analytics", "productivity"],
-    "featured": true
+    "featured": false
   },
   {
     "id": "orbit-workspace",
