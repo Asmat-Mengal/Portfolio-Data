@@ -32,7 +32,8 @@
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "Spring Boot", "PostgreSQL", "Tailwind CSS"],
-    "tags": ["inventory", "analytics", "dashboard"]
+    "tags": ["inventory", "analytics", "dashboard"],
+    "featured": true
   },
   {
     "id": "monetra",
@@ -66,7 +67,8 @@
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Node.js", "MongoDB", "Recharts"],
-    "tags": ["finance", "analytics", "productivity"]
+    "tags": ["finance", "analytics", "productivity"],
+    "featured": true
   },
   {
     "id": "orbit-workspace",
@@ -100,7 +102,8 @@
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Express.js", "PostgreSQL"],
-    "tags": ["project-management", "collaboration", "productivity"]
+    "tags": ["project-management", "collaboration", "productivity"],
+    "featured": false
   },
   {
     "id": "atmos-weather",
@@ -134,7 +137,8 @@
     "year": "2026",
     "role": "Frontend developer",
     "technologies": ["React", "TypeScript", "Tailwind CSS", "REST API"],
-    "tags": ["weather", "api", "frontend"]
+    "tags": ["weather", "api", "frontend"],
+    "featured": false
   },
   {
     "id": "velora-booking",
@@ -168,7 +172,8 @@
     "year": "2026",
     "role": "Mobile developer",
     "technologies": ["Flutter", "Dart", "Node.js", "MongoDB"],
-    "tags": ["mobile", "booking", "cross-platform"]
+    "tags": ["mobile", "booking", "cross-platform"],
+    "featured": false
   },
   {
     "id": "sortly-desktop",
@@ -202,7 +207,8 @@
     "year": "2026",
     "role": "Desktop developer",
     "technologies": ["Python", "PySide6", "SQLite"],
-    "tags": ["desktop", "file-management", "utility"]
+    "tags": ["desktop", "file-management", "utility"],
+    "featured": false
   },
   {
     "id": "pulsewatch",
@@ -236,7 +242,8 @@
     "year": "2026",
     "role": "Backend developer",
     "technologies": ["React", "Node.js", "Express.js", "PostgreSQL"],
-    "tags": ["monitoring", "api", "backend"]
+    "tags": ["monitoring", "api", "backend"],
+    "featured": true
   },
   {
     "id": "entryflow",
@@ -270,7 +277,8 @@
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "Spring Boot", "MySQL", "ZXing"],
-    "tags": ["attendance", "education", "qr-code"]
+    "tags": ["attendance", "education", "qr-code"],
+    "featured": false
   },
   {
     "id": "flowforge",
@@ -304,7 +312,8 @@
     "year": "2026",
     "role": "Automation developer",
     "technologies": ["Python", "FastAPI", "SQLite"],
-    "tags": ["automation", "workflow", "python"]
+    "tags": ["automation", "workflow", "python"],
+    "featured": false
   },
   {
     "id": "devvault",
@@ -338,6 +347,7 @@
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Supabase", "Tailwind CSS"],
-    "tags": ["developer-tools", "code", "productivity"]
+    "tags": ["developer-tools", "code", "productivity"],
+    "featured": false
   }
 ]
