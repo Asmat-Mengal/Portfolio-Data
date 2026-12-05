@@ -1,122 +1,134 @@
 
 [
   {
-    "id": "inventory-management-system",
-    "title": "Inventory Management System",
+    "id": "nexora-stock",
+    "title": "Nexora — Stock Control",
     "category": "Web App",
-    "description": "A centralized inventory platform for managing products, stock levels, suppliers, and orders.",
-    "shortDescription": "A full-stack inventory dashboard with stock monitoring, product management, and reporting.",
-    "fullDescription": "A responsive inventory management platform designed to organize daily stock operations. It includes product records, stock movement tracking, supplier information, and reporting tools.",
-    "problem": "Managing inventory through spreadsheets can lead to outdated records and inconsistent stock information.",
-    "approach": "Create a centralized database, build REST APIs, and develop a dashboard for managing inventory operations.",
-    "outcome": "Provides a structured way to manage stock records and review inventory activity.",
+    "description": "A modern stock control platform for managing products, suppliers, orders, and inventory activity.",
+    "shortDescription": "An inventory management dashboard with product tracking, supplier records, and stock analytics.",
+    "fullDescription": "Nexora brings inventory operations into one organized workspace. It provides product management, stock monitoring, supplier records, and reporting tools.",
+    "problem": "Scattered inventory records make it difficult to track stock and maintain accurate product information.",
+    "approach": "A centralized inventory database connected to a responsive dashboard and REST API.",
+    "outcome": "A structured workspace for monitoring inventory and reviewing stock activity.",
     "features": [
       "Product management",
-      "Stock level monitoring",
-      "Supplier records",
-      "Stock movement history",
-      "Search and filtering",
-      "Inventory reports"
+      "Stock monitoring",
+      "Supplier management",
+      "Order tracking",
+      "Inventory reports",
+      "Advanced search"
     ],
     "stats": {
       "Modules": "6",
       "Database": "PostgreSQL"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=85",
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "Spring Boot", "PostgreSQL", "Tailwind CSS"],
-    "tags": ["inventory", "dashboard", "full-stack"]
+    "tags": ["inventory", "analytics", "dashboard"]
   },
   {
-    "id": "personal-finance-tracker",
-    "title": "Personal Finance Tracker",
+    "id": "monetra",
+    "title": "Monetra — Finance Tracker",
     "category": "Web App",
-    "description": "A personal finance application for recording income, expenses, budgets, and monthly spending.",
-    "shortDescription": "A clean financial dashboard that organizes transactions and visualizes spending patterns.",
-    "fullDescription": "A finance tracking application featuring transaction management, category-based expenses, monthly budgets, and visual summaries.",
-    "problem": "Tracking personal expenses manually makes it difficult to understand spending habits.",
-    "approach": "Build a transaction system with categorized records and interactive charts.",
-    "outcome": "Makes financial records easier to organize and review.",
+    "description": "A personal finance workspace for organizing income, expenses, budgets, and financial activity.",
+    "shortDescription": "A minimalist finance dashboard with transaction management and spending analytics.",
+    "fullDescription": "Monetra helps users organize financial records through categorized transactions, budget management, and monthly financial summaries.",
+    "problem": "Keeping track of everyday spending manually makes it difficult to understand financial patterns.",
+    "approach": "A transaction management system with categorized records, budget limits, and interactive visualizations.",
+    "outcome": "A clear overview of financial activity and spending trends.",
     "features": [
-      "Income and expense tracking",
-      "Custom expense categories",
-      "Monthly budget management",
-      "Spending charts",
-      "Transaction search",
-      "Monthly summaries"
+      "Income tracking",
+      "Expense categories",
+      "Monthly budgets",
+      "Interactive charts",
+      "Transaction history",
+      "Financial summaries"
     ],
     "stats": {
-      "Main modules": "5",
+      "Modules": "5",
       "Charts": "4"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=85",
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Node.js", "MongoDB", "Recharts"],
-    "tags": ["finance", "analytics", "dashboard"]
+    "tags": ["finance", "analytics", "productivity"]
   },
   {
-    "id": "task-management-platform",
-    "title": "Task Management Platform",
+    "id": "orbit-workspace",
+    "title": "Orbit — Team Workspace",
     "category": "Web App",
-    "description": "A collaborative workspace for organizing tasks, managing deadlines, and tracking project progress.",
-    "shortDescription": "A productivity platform with project boards, task assignments, and progress tracking.",
-    "fullDescription": "A project management application that allows users to create workspaces, organize projects, assign tasks, and monitor progress.",
-    "problem": "Tasks spread across messages and documents can become difficult to track.",
-    "approach": "Develop a structured workspace with task statuses, deadlines, and user assignments.",
-    "outcome": "Creates a centralized view of project activity and outstanding work.",
+    "description": "A collaborative workspace for managing projects, assigning tasks, and organizing team activity.",
+    "shortDescription": "A project management platform with Kanban boards, task assignments, and progress tracking.",
+    "fullDescription": "Orbit provides a shared workspace where teams can organize projects, manage deadlines, assign responsibilities, and review progress.",
+    "problem": "Project updates and responsibilities can become scattered across different communication channels.",
+    "approach": "A workspace-based application with task boards, project records, and activity tracking.",
+    "outcome": "A centralized place to organize tasks and monitor project progress.",
     "features": [
       "Project workspaces",
-      "Task creation and assignment",
-      "Deadline management",
-      "Kanban board",
-      "Activity history",
+      "Kanban boards",
+      "Task assignments",
+      "Deadline tracking",
+      "Activity timeline",
       "Progress overview"
     ],
     "stats": {
-      "Views": "4",
+      "Main views": "4",
       "Task statuses": "4"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&q=85",
+      "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Express.js", "PostgreSQL"],
-    "tags": ["productivity", "project-management"]
+    "tags": ["project-management", "collaboration", "productivity"]
   },
   {
-    "id": "weather-dashboard",
-    "title": "Weather Dashboard",
+    "id": "atmos-weather",
+    "title": "Atmos — Weather Explorer",
     "category": "Web App",
-    "description": "A location-based weather dashboard displaying current conditions and forecast information.",
-    "shortDescription": "A responsive weather interface with location search, forecasts, and weather summaries.",
-    "fullDescription": "A weather application that retrieves forecast information from a weather API and presents it through a simple responsive interface.",
-    "problem": "Weather information can be spread across multiple pages and difficult to compare.",
-    "approach": "Integrate a weather API and organize current conditions and forecasts into clear sections.",
-    "outcome": "Provides an accessible overview of weather conditions and upcoming forecasts.",
+    "description": "A weather exploration interface for viewing current conditions, forecasts, and location information.",
+    "shortDescription": "A responsive weather application with location search and forecast visualization.",
+    "fullDescription": "Atmos retrieves weather information from an external API and organizes current conditions and forecast data into an accessible interface.",
+    "problem": "Weather information is often spread across several screens and can be difficult to compare.",
+    "approach": "Integrate a weather API and present forecasts through organized sections and location search.",
+    "outcome": "A simple interface for exploring current weather and upcoming conditions.",
     "features": [
-      "City search",
-      "Current weather conditions",
-      "Multi-day forecast",
-      "Temperature display",
-      "Responsive layout",
-      "Recent locations"
+      "Location search",
+      "Current conditions",
+      "Multi-day forecasts",
+      "Temperature information",
+      "Recent locations",
+      "Responsive interface"
     ],
     "stats": {
       "Forecast": "7 days",
-      "Data source": "Weather API"
+      "Data": "Live API"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=1600&q=85",
+      "https://images.unsplash.com/photo-1534088568595-a066f410bcda?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
@@ -125,17 +137,17 @@
     "tags": ["weather", "api", "frontend"]
   },
   {
-    "id": "booking-management-app",
-    "title": "Booking Management App",
+    "id": "velora-booking",
+    "title": "Velora — Booking App",
     "category": "Mobile App",
-    "description": "A mobile booking application for browsing available services and managing reservations.",
-    "shortDescription": "A cross-platform booking experience with service listings, appointment selection, and booking history.",
-    "fullDescription": "A mobile application that allows users to explore services, select available appointment slots, and manage their reservations.",
-    "problem": "Managing appointments manually can create scheduling conflicts and communication delays.",
-    "approach": "Build a mobile interface connected to a backend booking system with availability management.",
-    "outcome": "Provides a more organized booking and reservation workflow.",
+    "description": "A mobile booking experience for discovering services, selecting appointment times, and managing reservations.",
+    "shortDescription": "A cross-platform booking app with service discovery and appointment management.",
+    "fullDescription": "Velora provides a mobile interface for browsing services, viewing availability, and managing reservations through a connected backend.",
+    "problem": "Manual appointment scheduling can create communication delays and overlapping bookings.",
+    "approach": "Develop a mobile booking interface connected to an availability and reservation system.",
+    "outcome": "An organized digital booking workflow for customers and service providers.",
     "features": [
-      "Service listings",
+      "Service discovery",
       "Appointment scheduling",
       "Availability calendar",
       "Booking history",
@@ -143,59 +155,65 @@
       "User profiles"
     ],
     "stats": {
-      "Platforms": "Android and iOS",
+      "Platforms": "2",
       "Main modules": "6"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=85",
+      "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1200&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Mobile developer",
     "technologies": ["Flutter", "Dart", "Node.js", "MongoDB"],
-    "tags": ["booking", "mobile", "cross-platform"]
+    "tags": ["mobile", "booking", "cross-platform"]
   },
   {
-    "id": "file-organizer",
-    "title": "Smart File Organizer",
+    "id": "sortly-desktop",
+    "title": "Sortly — File Manager",
     "category": "Desktop",
-    "description": "A desktop utility that organizes files into folders based on file types and configurable rules.",
-    "shortDescription": "A lightweight desktop application for sorting, finding, and organizing local files.",
-    "fullDescription": "A desktop utility that scans a selected directory and helps users organize files using configurable rules, file extensions, and destination folders.",
-    "problem": "Downloads and working directories can become cluttered with files of different types.",
-    "approach": "Create a local file scanning and organization workflow with preview and user confirmation.",
-    "outcome": "Makes repetitive file organization easier while keeping users in control of file changes.",
+    "description": "A desktop utility for organizing local files using file types, custom rules, and destination folders.",
+    "shortDescription": "A lightweight desktop tool for sorting and organizing files automatically.",
+    "fullDescription": "Sortly helps users organize local directories through configurable sorting rules, file type detection, and a preview before changes are applied.",
+    "problem": "Downloads and working folders can become cluttered with unrelated files.",
+    "approach": "Build a local file scanning utility with configurable organization rules and confirmation before moving files.",
+    "outcome": "A more organized file structure through a repeatable desktop workflow.",
     "features": [
       "File type detection",
       "Custom sorting rules",
       "Folder organization",
       "Preview before moving",
       "Duplicate name handling",
-      "Activity log"
+      "Activity history"
     ],
     "stats": {
-      "Organization modes": "5",
-      "Execution": "Local"
+      "Execution": "Local",
+      "Organization": "Rule based"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&q=85",
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Desktop developer",
     "technologies": ["Python", "PySide6", "SQLite"],
-    "tags": ["desktop", "utility", "automation"]
+    "tags": ["desktop", "file-management", "utility"]
   },
   {
-    "id": "api-monitor",
-    "title": "API Monitoring Dashboard",
+    "id": "pulsewatch",
+    "title": "PulseWatch — API Monitor",
     "category": "Web App",
-    "description": "A monitoring interface for checking API availability, response times, and service status.",
-    "shortDescription": "A developer dashboard for monitoring endpoints and reviewing response history.",
-    "fullDescription": "A monitoring application that periodically checks configured API endpoints and stores status information for historical review.",
-    "problem": "Developers need a convenient way to notice service interruptions and slow responses.",
-    "approach": "Create scheduled health checks, record response information, and display results through a dashboard.",
-    "outcome": "Offers a centralized overview of endpoint health and historical performance.",
+    "description": "A developer monitoring dashboard for checking endpoint availability and reviewing response performance.",
+    "shortDescription": "An API monitoring interface with scheduled checks, status history, and response time analytics.",
+    "fullDescription": "PulseWatch monitors configured API endpoints and stores health check results for historical analysis and service overview.",
+    "problem": "Developers need a convenient overview of endpoint health and service interruptions.",
+    "approach": "Create scheduled HTTP checks, store response details, and visualize monitoring history.",
+    "outcome": "A centralized view of endpoint availability and response performance.",
     "features": [
       "Endpoint registration",
       "Scheduled health checks",
@@ -205,59 +223,65 @@
       "Service overview"
     ],
     "stats": {
-      "Monitoring": "HTTP endpoints",
-      "History": "Stored checks"
+      "Monitoring": "HTTP",
+      "History": "Persistent"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=85",
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Backend developer",
     "technologies": ["React", "Node.js", "Express.js", "PostgreSQL"],
-    "tags": ["api", "monitoring", "backend"]
+    "tags": ["monitoring", "api", "backend"]
   },
   {
-    "id": "qr-attendance-system",
-    "title": "QR Attendance System",
+    "id": "entryflow",
+    "title": "EntryFlow — Attendance System",
     "category": "Web App",
-    "description": "An attendance management platform that uses QR codes to record and review attendance.",
-    "shortDescription": "A web-based attendance solution with QR generation, attendance records, and reporting.",
-    "fullDescription": "A platform for managing attendance sessions. Administrators create sessions and QR codes, while attendance records are stored and displayed through a dashboard.",
-    "problem": "Manual attendance records can take time to maintain and organize.",
-    "approach": "Build session management, QR-based check-in, and attendance reporting features.",
-    "outcome": "Provides a digital workflow for recording and reviewing attendance.",
+    "description": "A digital attendance management platform with QR-based check-in and attendance reporting.",
+    "shortDescription": "An attendance dashboard for creating sessions and organizing attendance records.",
+    "fullDescription": "EntryFlow allows administrators to create attendance sessions and QR codes, while providing a dashboard for reviewing attendance records.",
+    "problem": "Manual attendance records can be time-consuming to maintain and organize.",
+    "approach": "Build session management, QR-based check-in, and attendance reporting tools.",
+    "outcome": "A structured digital workflow for recording and reviewing attendance.",
     "features": [
       "Session creation",
       "QR code generation",
       "Attendance recording",
-      "Student records",
+      "Student management",
       "Attendance reports",
       "Admin dashboard"
     ],
     "stats": {
-      "Main modules": "6",
+      "Modules": "6",
       "Check-in": "QR based"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600&q=85",
+      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
     "role": "Full-stack developer",
     "technologies": ["React", "Spring Boot", "MySQL", "ZXing"],
-    "tags": ["qr-code", "attendance", "education"]
+    "tags": ["attendance", "education", "qr-code"]
   },
   {
-    "id": "automation-workflow-tool",
-    "title": "Workflow Automation Tool",
+    "id": "flowforge",
+    "title": "FlowForge — Workflow Builder",
     "category": "Automation",
-    "description": "A configurable automation utility for connecting repetitive tasks into reusable workflows.",
-    "shortDescription": "A rule-based automation tool with triggers, actions, and execution logs.",
-    "fullDescription": "An automation application where users define simple workflows using triggers and actions, then review execution results.",
-    "problem": "Repeated manual tasks take time and can lead to inconsistent results.",
-    "approach": "Design a workflow engine with configurable steps, validation, and execution logging.",
-    "outcome": "Helps users structure and repeat routine digital tasks.",
+    "description": "A workflow automation tool for connecting triggers and actions into reusable task sequences.",
+    "shortDescription": "A rule-based automation platform with configurable workflows and execution history.",
+    "fullDescription": "FlowForge provides a structured interface for creating workflows, configuring triggers, defining actions, and reviewing execution results.",
+    "problem": "Repeated digital tasks take time and can produce inconsistent results.",
+    "approach": "Create a workflow engine with configurable steps, validation, and execution logs.",
+    "outcome": "A reusable system for organizing and automating routine digital processes.",
     "features": [
       "Workflow creation",
       "Trigger configuration",
@@ -270,8 +294,11 @@
       "Workflow elements": "Triggers and actions",
       "Execution": "Rule based"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&q=85",
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
@@ -280,29 +307,32 @@
     "tags": ["automation", "workflow", "python"]
   },
   {
-    "id": "developer-snippet-library",
-    "title": "Developer Snippet Library",
+    "id": "devvault",
+    "title": "DevVault — Snippet Library",
     "category": "Web App",
-    "description": "A searchable library for saving, organizing, and reusing frequently used code snippets.",
-    "shortDescription": "A developer-focused snippet manager with language filters, tags, and code highlighting.",
-    "fullDescription": "A web application for organizing reusable code snippets. Users can create entries, assign programming languages, add tags, and search their collection.",
-    "problem": "Useful code examples often become scattered across notes, repositories, and text files.",
-    "approach": "Build a searchable snippet database with syntax highlighting and structured metadata.",
-    "outcome": "Creates one organized location for reusable development notes and code examples.",
+    "description": "A searchable developer library for saving, organizing, and reusing frequently used code snippets.",
+    "shortDescription": "A code snippet manager with language filters, tags, and syntax highlighting.",
+    "fullDescription": "DevVault provides a structured place to store reusable code examples, organize snippets by programming language, and search saved entries.",
+    "problem": "Useful code examples often become scattered across notes and repositories.",
+    "approach": "Build a searchable snippet database with language metadata, tags, and syntax highlighting.",
+    "outcome": "A centralized library for reusable code and development notes.",
     "features": [
       "Snippet creation and editing",
       "Programming language filters",
       "Tag management",
       "Syntax highlighting",
       "Full-text search",
-      "Copy-to-clipboard"
+      "Copy to clipboard"
     ],
     "stats": {
       "Core modules": "6",
-      "Languages": "Multi-language"
+      "Languages": "Multiple"
     },
-    "images": [],
-    "image": "",
+    "images": [
+      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1600&q=85",
+      "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1600&q=85"
+    ],
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&q=85",
     "liveLink": "",
     "github": "",
     "year": "2026",
