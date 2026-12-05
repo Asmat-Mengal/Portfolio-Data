@@ -31,7 +31,7 @@
     "role": "Full-stack developer",
     "technologies": ["React", "Spring Boot", "PostgreSQL", "Tailwind CSS"],
     "tags": ["inventory", "analytics", "dashboard"],
-    "featured": false
+    "featured": true
   },
   {
     "id": "monetra",
