@@ -101,7 +101,7 @@
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Express.js", "PostgreSQL"],
     "tags": ["project-management", "collaboration", "productivity"],
-    "featured": true
+    "featured": false
   },
   {
     "id": "atmos-weather",
