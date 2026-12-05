@@ -171,7 +171,7 @@
     "role": "Mobile developer",
     "technologies": ["Flutter", "Dart", "Node.js", "MongoDB"],
     "tags": ["mobile", "booking", "cross-platform"],
-    "featured": false
+    "featured": true
   },
   {
     "id": "sortly-desktop",
