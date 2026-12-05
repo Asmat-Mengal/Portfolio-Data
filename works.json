@@ -37,7 +37,7 @@
   },
   {
     "id": "monetra",
-    "title": "Monetra — Finance Tracker",
+    "title": "Monetra hahahahahaha — Finance Tracker",
     "category": "Web App",
     "description": "A personal finance workspace for organizing income, expenses, budgets, and financial activity.",
     "shortDescription": "A minimalist finance dashboard with transaction management and spending analytics.",
@@ -103,7 +103,7 @@
     "role": "Full-stack developer",
     "technologies": ["React", "TypeScript", "Express.js", "PostgreSQL"],
     "tags": ["project-management", "collaboration", "productivity"],
-    "featured": false
+    "featured": true
   },
   {
     "id": "atmos-weather",
