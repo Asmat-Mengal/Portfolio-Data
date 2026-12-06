@@ -1,0 +1,158 @@
+
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "When I first started building applications with Spring Boot, I thought a controller was supposed to handle almost everything. It received the request, checked the input, performed the business logic, communicated with the database, and returned a response. For a small application, this approach seemed perfectly reasonable. There were only a few endpoints, the code was easy to follow, and everything worked."
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem appeared as the application grew. A controller that originally contained a few lines slowly became responsible for dozens of decisions. Updating one feature meant touching code that was also responsible for other features. Testing became harder, and the same logic sometimes appeared in multiple places. That experience taught me a simple design rule: controllers should handle HTTP requests, while services should handle business decisions."
+    },
+    {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80",
+      "alt": "Developer working with code on a computer screen",
+      "caption": "A clean application structure starts with clear responsibilities."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What should a controller actually do?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A controller is the entry point between an HTTP client and the application. Its job is to understand the incoming request, read the required parameters, validate the request at the appropriate boundary, call the correct service method, and return a suitable HTTP response. It should not need to understand every business rule behind the operation."
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, imagine an endpoint that creates a new customer account. The controller receives the request body and passes the data to a service. The service decides whether the email address is already registered, applies the relevant rules, saves the customer, and returns the result. The controller then converts that result into an HTTP response."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A controller that does too much"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consider this simplified example. It mixes request handling, business decisions, and persistence in one place. The example is intentionally small, but the same pattern becomes difficult to maintain when an endpoint grows."
+    },
+    {
+      "type": "code",
+      "language": "java",
+      "code": " @RestController\n @RequestMapping(\"/api/customers\")\n public class CustomerController {\n\n     private final CustomerRepository repository;\n\n     public CustomerController(CustomerRepository repository) {\n         this.repository = repository;\n     }\n\n     @PostMapping\n     public ResponseEntity<?> createCustomer(\n             @RequestBody Customer customer) {\n\n         if (repository.existsByEmail(customer.getEmail())) {\n             return ResponseEntity.badRequest()\n                     .body(\"Email already exists\");\n         }\n\n         Customer saved = repository.save(customer);\n\n         return ResponseEntity.ok(saved);\n     }\n }"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is nothing mysterious about this code. It may work for a small example. However, the controller now knows how customers are checked and saved. If the registration rules change, the controller must change too. If another part of the application needs the same registration operation, the logic may have to be repeated."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Move business decisions into a service"
+    },
+    {
+      "type": "paragraph",
+      "text": "A service gives business operations a dedicated home. It can coordinate repositories, apply rules, and decide what should happen when a particular operation is requested. The controller does not need to know how those decisions are made. It only needs to call the service and handle the response."
+    },
+    {
+      "type": "code",
+      "language": "java",
+      "code": "@Service\npublic class CustomerService {\n\n    private final CustomerRepository repository;\n\n    public CustomerService(CustomerRepository repository) {\n        this.repository = repository;\n    }\n\n    public Customer createCustomer(Customer customer) {\n        if (repository.existsByEmail(customer.getEmail())) {\n            throw new IllegalArgumentException(\n                \"Email already exists\"\n            );\n        }\n\n        return repository.save(customer);\n    }\n}"
+    },
+    {
+      "type": "paragraph",
+      "text": "The controller becomes much smaller because the business operation has moved into its own class. A production application would normally use a dedicated request DTO, bean validation, and centralized exception handling rather than accepting a persistence entity directly. The important idea is the separation of responsibilities, not the exact shape of this example."
+    },
+    {
+      "type": "code",
+      "language": "java",
+      "code": "@RestController\n@RequestMapping(\"/api/customers\")\npublic class CustomerController {\n\n    private final CustomerService service;\n\n    public CustomerController(CustomerService service) {\n        this.service = service;\n    }\n\n    @PostMapping\n    public ResponseEntity<Customer> createCustomer(\n            @RequestBody Customer customer) {\n\n        Customer saved = service.createCustomer(customer);\n\n        return ResponseEntity.status(HttpStatus.CREATED)\n                .body(saved);\n    }\n}"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why this separation makes a difference"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first benefit is maintainability. When a business rule changes, I know where to look. When an endpoint needs a different HTTP response, I can work on the controller without rewriting the underlying operation. Each class has a clearer reason to change."
+    },
+    {
+      "type": "paragraph",
+      "text": "The second benefit is testing. A service can be tested independently from the web layer. I can verify that duplicate emails are rejected or that a customer is saved correctly without sending an actual HTTP request. Controller tests can focus on request mapping, validation, and response status codes."
+    },
+    {
+      "type": "paragraph",
+      "text": "The third benefit is reuse. A registration operation might eventually be called by a web controller, an administrative endpoint, or another application component. Keeping the operation in a service makes it easier to reuse without copying the same rules into several controllers."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Keep the architecture practical"
+    },
+    {
+      "type": "paragraph",
+      "text": "Thin controllers do not mean creating a service class for every single line of code. Abstraction should solve a real problem. A simple endpoint that only returns static information does not need an elaborate architecture. The goal is to give each part of the application a clear responsibility without creating unnecessary layers."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Controllers receive requests and return HTTP responses.",
+        "Services coordinate business operations and rules.",
+        "Repositories handle data access.",
+        "DTOs define the data exchanged through an API.",
+        "Validation and exception handling should be placed at appropriate application boundaries."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For more detail, the official Spring documentation is a useful reference. You can explore the guides for building REST services at https://spring.io/guides and learn about dependency injection and application structure in the Spring Framework reference documentation at https://docs.spring.io/spring-framework/reference/."
+    },
+    {
+      "type": "quote",
+      "text": "A class becomes easier to maintain when it has one clear responsibility."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What I take away from this"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keeping controllers thin is not about following a rule just because a tutorial recommends it. It is about making future changes less difficult. As an application grows, clear boundaries help developers understand where a decision belongs and which part of the system should be updated."
+    },
+    {
+      "type": "paragraph",
+      "text": "I still prefer starting with the simplest structure that works. But when business logic begins to grow, I move it into a service before the controller becomes responsible for everything. That small decision makes the application easier to read, test, and extend."
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "text": "If you are learning Spring Boot, start with the official "
+        },
+        {
+          "type": "link",
+          "text": "Spring guides",
+          "url": "https://spring.io/guides"
+        },
+        {
+          "type": "text",
+          "text": " and build a small REST API using separate controller, service, and repository classes. You can also "
+        },
+        {
+          "type": "link",
+          "text": "explore my other articles",
+          "url": "/blog"
+        },
+        {
+          "type": "text",
+          "text": " for more practical development notes."
+        }
+      ]
+    }
+  ]
+}
