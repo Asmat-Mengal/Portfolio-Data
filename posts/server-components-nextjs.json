@@ -1,0 +1,237 @@
+
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "When working with React, it is easy to assume that every component should run in the browser. That has been the familiar model for many React applications: the server sends the application, the browser loads JavaScript, and React renders the interface on the client. This approach is still useful, but modern React frameworks have introduced another way to think about rendering."
+    },
+    {
+      "type": "paragraph",
+      "text": "Server Components allow parts of a React application to render on the server. Instead of sending all the component's implementation to the browser, the server can prepare the component output and send the result as part of the page. This creates opportunities to reduce client-side JavaScript and keep certain operations closer to the server."
+    },
+    {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&q=80",
+      "alt": "Web development code displayed on a computer screen",
+      "caption": "Modern React applications can divide work between the server and the browser."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "First, understand the difference"
+    },
+    {
+      "type": "paragraph",
+      "text": "A traditional client-rendered component runs in the browser. It can respond to clicks, update local state, read browser APIs, and manage interactive behavior. The browser needs the JavaScript required for those operations."
+    },
+    {
+      "type": "paragraph",
+      "text": "A Server Component runs on the server as part of the framework's rendering process. It can retrieve data and prepare UI without sending its component implementation to the browser. The result is delivered to the client through the framework's rendering system."
+    },
+    {
+      "type": "paragraph",
+      "text": "The distinction is not simply about where HTML is generated. It is also about which environment is responsible for a component, which capabilities are available to it, and whether its implementation needs to be included in the browser's JavaScript bundle."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A simple example"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine a blog page that displays a list of articles. The page needs to retrieve article information and render titles, dates, and summaries. If the page does not need browser-side interaction for that work, it can be a good candidate for server rendering."
+    },
+    {
+      "type": "code",
+      "language": "tsx",
+      "code": "async function BlogPage() {\n  const response = await fetch(\n    \"https://example.com/api/posts\"\n  );\n\n  const posts = await response.json();\n\n  return (\n    <main>\n      <h1>Latest articles</h1>\n\n      {posts.map((post) => (\n        <article key={post.id}>\n          <h2>{post.title}</h2>\n          <p>{post.excerpt}</p>\n        </article>\n      ))}\n    </main>\n  );\n}\n\nexport default BlogPage;"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a framework that supports React Server Components, a component like this can run on the server by default. The exact data-fetching approach depends on the framework and its version, but the important point is that the component does not need client-side state or event handlers to display the article list."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "When the browser needs to handle interaction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not every part of a page belongs on the server. A search field that responds as the user types, a menu that opens when clicked, or a counter that changes after a button press needs client-side behavior. These interactions depend on browser events and React state."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Next.js App Router, a component can be marked as a Client Component using the use client directive. This tells the framework that the component and its client-side dependencies need to be available in the browser."
+    },
+    {
+      "type": "code",
+      "language": "tsx",
+      "code": "\"use client\";\n\nimport { useState } from \"react\";\n\nexport default function LikeButton() {\n  const [liked, setLiked] = useState(false);\n\n  return (\n    <button onClick={() => setLiked(!liked)}>\n      {liked ? \"Liked\" : \"Like\"}\n    </button>\n  );\n}"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a suitable use of a Client Component because it responds to a user action and stores interactive state in the browser. The goal is not to avoid client components completely. The goal is to use them where the interface actually needs client-side capabilities."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why the separation matters"
+    },
+    {
+      "type": "paragraph",
+      "text": "One important advantage is that Server Components can access server-side resources without exposing those operations to the browser. For example, a server-side component can retrieve data from a database or use a private environment variable when the framework and application are configured correctly. Secrets must still be handled carefully; they should never be passed into client-visible props or bundled into browser code."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another advantage is that components which only display information do not need to ship their implementation as client-side JavaScript. This can help reduce the amount of JavaScript the browser must download and execute. The actual performance improvement depends on the application, its dependencies, and how much work is moved away from the client."
+    },
+    {
+      "type": "paragraph",
+      "text": "Server rendering can also make data access more direct. Instead of building a client component that calls an API after the page loads, a server component can retrieve the required data during the server rendering process. This can simplify some data flows and avoid unnecessary browser requests."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What Server Components cannot do"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Server Component cannot use browser-only APIs such as window or document. It cannot directly manage interactive state with useState or respond to browser click events with onClick. Those responsibilities belong in Client Components."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are also important boundaries between server and client components. Data passed from a server component to a client component must follow the framework's serialization rules. You should not assume that every JavaScript value or server-side object can be passed across that boundary."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Use Server Components for server-side data access and non-interactive UI.",
+        "Use Client Components for state, event handlers, and browser APIs.",
+        "Keep interactive components as small and focused as practical.",
+        "Avoid sending secrets or private server data to the browser.",
+        "Pass only supported data across the server-client boundary."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A common mistake: making everything a Client Component"
+    },
+    {
+      "type": "paragraph",
+      "text": "When developers first use the App Router, adding use client to a large component can feel like the easiest solution. It allows familiar React hooks and event handlers to work. However, marking a large part of the application as client-side can reduce some of the benefits that Server Components provide."
+    },
+    {
+      "type": "paragraph",
+      "text": "A better approach is to identify the interactive part of the interface and isolate it. A page can remain a Server Component while rendering a smaller Client Component for a search box, dropdown, or interactive control. This keeps the server and browser responsibilities easier to understand."
+    },
+    {
+      "type": "code",
+      "language": "tsx",
+      "code": "// Server Component\nimport SearchBox from \"./SearchBox\";\n\nexport default async function ProductsPage() {\n  const products = await getProducts();\n\n  return (\n    <main>\n      <h1>Products</h1>\n      <SearchBox />\n      <ProductList products={products} />\n    </main>\n  );\n}"
+    },
+    {
+      "type": "paragraph",
+      "text": "The search box can manage its own input state, while the page and product list can remain server-rendered if they do not require client-side interaction. This is one of the most useful patterns to understand when building applications with the App Router."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "When are Server Components worth using?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Server Components are especially useful when a page needs to retrieve data, display mostly static content, or access server-side resources. Blog pages, product detail pages, documentation pages, and content-heavy sections are common examples. They can also be combined with interactive components without making the entire page client-side."
+    },
+    {
+      "type": "paragraph",
+      "text": "They are not a reason to rewrite every existing React application. A project built with a client-side React setup can still be appropriate for its requirements. If the application is already fast, simple, and easy to maintain, changing its rendering architecture may not provide enough value to justify the work."
+    },
+    {
+      "type": "quote",
+      "text": "The best component is not always the one that runs in the browser. It is the one that runs in the environment that fits its responsibility."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Where to learn more"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "text": "The "
+        },
+        {
+          "type": "link",
+          "text": "Next.js Server Components documentation",
+          "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components"
+        },
+        {
+          "type": "text",
+          "text": " explains how the App Router separates server and client responsibilities. The "
+        },
+        {
+          "type": "link",
+          "text": "React Server Components reference",
+          "url": "https://react.dev/reference/rsc/server-components"
+        },
+        {
+          "type": "text",
+          "text": " provides the broader React perspective. You can also read about "
+        },
+        {
+          "type": "link",
+          "text": "React rendering concepts",
+          "url": "https://react.dev/learn"
+        },
+        {
+          "type": "text",
+          "text": " to strengthen your understanding of components and the rendering model."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "My takeaway"
+    },
+    {
+      "type": "paragraph",
+      "text": "Server Components make more sense when I stop thinking of them as a replacement for Client Components. They are two parts of a rendering model with different responsibilities. The server is useful for data access and preparing content, while the browser is essential for interaction and user-driven state."
+    },
+    {
+      "type": "paragraph",
+      "text": "I would start by identifying what a page actually needs to do. If it mainly retrieves and displays information, server rendering may be a natural fit. If it needs browser interaction, I would isolate that behavior in a Client Component. Keeping that distinction clear makes the architecture easier to reason about and can help avoid shipping unnecessary JavaScript."
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "text": "If you are exploring modern React architecture, start with the "
+        },
+        {
+          "type": "link",
+          "text": "official Next.js documentation",
+          "url": "https://nextjs.org/docs"
+        },
+        {
+          "type": "text",
+          "text": " and experiment with a small page that combines server-rendered content with one interactive component. You can find "
+        },
+        {
+          "type": "link",
+          "text": "more development articles here",
+          "url": "/blog"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    }
+  ]
+}
