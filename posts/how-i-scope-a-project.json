@@ -3,11 +3,21 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Most project problems begin before the first line of code. Someone assumes a feature is included. Someone else assumes it is not."
+      "text": "A project can look simple when it is described in a conversation. Someone needs a website. Someone else wants an online booking system. A business wants an application that keeps track of customers and orders. Everyone understands the general idea, so it feels natural to start discussing technologies and development timelines."
     },
     {
       "type": "paragraph",
-      "text": "By the time anyone notices, the budget and the patience are both thin. I scope every project before I build it. Here is the process, in plain steps."
+      "text": "But a general idea is not yet a development plan. Two people can agree that they want a booking system while imagining completely different products. One may expect online payments, automatic reminders, customer accounts, and reporting. The other may only expect a calendar and a confirmation message. Neither person is necessarily wrong. They simply have different expectations."
+    },
+    {
+      "type": "paragraph",
+      "text": "That is why I believe project scoping should happen before development. It turns an idea into an agreed set of outcomes, features, limits, and stages. It also gives everyone a reference point when new requests appear later."
+    },
+    {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80",
+      "alt": "Planning project tasks and reviewing documents at a desk",
+      "caption": "Good planning makes the development process easier to understand."
     },
     {
       "type": "heading",
@@ -16,15 +26,39 @@
     },
     {
       "type": "paragraph",
-      "text": "Clients often arrive with a list of features. I understand why. Features are easy to name."
+      "text": "Clients often arrive with a list of features. Features are easy to name: a login page, a dashboard, a search bar, a payment form, or an admin panel. These details are useful, but they do not explain why the project is being built."
     },
     {
       "type": "paragraph",
-      "text": "But a list does not tell me what success looks like. So my first question is different: what should be true after this project that is not true today?"
+      "text": "My first question is different: what should be true after this project that is not true today? The answer might be that customers can make appointments without calling the business, or that a team no longer needs to copy information between several spreadsheets. That outcome becomes the anchor for the project."
     },
     {
       "type": "paragraph",
-      "text": "The answer might be \"customers can book without calling us\" or \"my team stops copying data between sheets.\" That sentence becomes the anchor. Every feature is measured against it. If a feature does not support the outcome, we talk about whether it belongs."
+      "text": "Once the outcome is clear, every proposed feature can be evaluated against it. Does the feature help achieve the result? Is it necessary for the first version? Is there a simpler way to solve the same problem? These questions keep the conversation focused on value instead of collecting features without a clear purpose."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Understand who will use the product"
+    },
+    {
+      "type": "paragraph",
+      "text": "A project is easier to scope when the people using it are clearly identified. A booking system might have customers, staff members, and administrators. Each group has different needs. Customers need a straightforward way to choose an available time. Staff members need to manage appointments. Administrators may need to control services, schedules, and access."
+    },
+    {
+      "type": "paragraph",
+      "text": "I try to understand the main actions each user needs to perform. This often reveals requirements that a general feature list misses. It also helps identify which screens and permissions are actually necessary."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Identify the main user groups.",
+        "Write down the most important task for each group.",
+        "Understand what information each user needs.",
+        "Identify who can create, update, view, or remove information.",
+        "Separate essential user journeys from optional improvements."
+      ]
     },
     {
       "type": "heading",
@@ -33,63 +67,72 @@
     },
     {
       "type": "paragraph",
-      "text": "This step feels awkward, and it is the most useful one. I list what the project will not cover. For example: no payment integration in the first version, no reports beyond the basics, no content writing."
+      "text": "This step can feel uncomfortable, but it is one of the most useful parts of scoping. A project document should explain what is included and what is not. If the first version does not include payment integration, advanced reporting, mobile applications, or content writing, those exclusions should be written down."
     },
     {
       "type": "paragraph",
-      "text": "When something is written as out of scope, it stops being a surprise later. It also becomes an easy conversation. We can add it as a second stage, with its own price and timeline."
+      "text": "An exclusion is not a rejection of a good idea. It simply means that the idea is outside the current agreement. It can be considered for a later stage with its own estimate, timeline, and requirements. Writing it down prevents an optional feature from quietly becoming an assumed part of the original project."
+    },
+    {
+      "type": "quote",
+      "text": "A clear boundary is easier to manage than an expectation nobody discussed."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Break the work into stages"
+      "text": "Break the work into manageable stages"
     },
     {
       "type": "paragraph",
-      "text": "A large project feels risky because nothing is visible for a long time. I split the work into stages. Each stage produces something you can see and test."
+      "text": "A large project can feel risky because a long time may pass before anyone sees a working result. I prefer dividing the work into stages. Each stage should produce something that can be reviewed, tested, or discussed. This makes progress visible and creates natural opportunities to correct misunderstandings."
     },
     {
       "type": "paragraph",
-      "text": "The first stage is usually the smallest useful version of the product. Stages give you three things:"
-    },
-    {
-      "type": "list",
-      "style": "unordered",
-      "items": [
-        "Early proof that the direction is right.",
-        "Natural points to change course.",
-        "A clear checkpoint for review after each stage."
-      ]
+      "text": "For an online booking system, the first stage might include service selection, an available-time calendar, and a confirmation message. A later stage might introduce online payments and automatic reminders. Customer reviews could be considered after the booking process is working reliably."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "A short example"
+      "text": "Turn the scope into something measurable"
     },
     {
       "type": "paragraph",
-      "text": "Say a client wants an online booking page. The feature list says: calendar, payments, reminders, and reviews."
+      "text": "A useful scope document should describe more than broad intentions. It should include requirements that can be checked. Instead of writing that the system should have a good booking experience, describe what a customer must be able to do and what the system should display after each action."
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "Feature: Appointment booking\n\nUser: Customer\n\nRequirements:\n1. View available appointment dates.\n2. Select an available time slot.\n3. Enter the required contact details.\n4. Submit the booking request.\n5. Receive a booking confirmation.\n\nOut of scope for version 1:\n- Online payment processing\n- Customer review system\n- Loyalty and reward points"
     },
     {
       "type": "paragraph",
-      "text": "The outcome is: customers book without calling."
-    },
-    {
-      "type": "paragraph",
-      "text": "The first stage is the calendar and a confirmation email. Payments and reminders move to stage two. Reviews wait until there is a reason to have them. The project is no smaller. It is just ordered by what supports the outcome."
+      "text": "This format is simple, but it gives both sides something concrete to review. It also makes it easier to estimate the work because the team can see what needs to be implemented and tested."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Agree on how changes are handled"
+      "text": "Agree on how changes will be handled"
     },
     {
       "type": "paragraph",
-      "text": "Change is normal. New ideas appear once people see working software. I do not treat that as a problem. I treat it as something to plan for."
+      "text": "Change is normal in software development. New ideas appear when people see a prototype or use an early version of the product. I do not treat every new request as a problem. I treat it as a decision that needs to be evaluated."
     },
     {
       "type": "paragraph",
-      "text": "When a request falls outside the agreed scope, I write down what it involves, what it costs, and how it affects the timeline. You decide whether to add it, swap it for something else, or save it for later. Nothing changes without agreement."
+      "text": "When a request falls outside the agreed scope, I describe what it involves, how it affects the timeline, and whether it changes the cost. The client can then decide whether to add it, exchange it for another feature, or save it for a later stage. The important part is that the change is discussed before the plan is changed."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Estimate with assumptions, not false certainty"
+    },
+    {
+      "type": "paragraph",
+      "text": "Estimates are more useful when their assumptions are visible. A timeline depends on the agreed requirements, the availability of content and feedback, external services, and the complexity of the work. I prefer explaining these dependencies instead of presenting a number that looks exact but is based on incomplete information."
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, a booking feature may be straightforward if the client already has a clear schedule and service list. It becomes a different task if the system must synchronize with an external calendar, support multiple locations, and handle complex availability rules. Those details should be discovered before making a confident estimate."
     },
     {
       "type": "heading",
@@ -98,26 +141,24 @@
     },
     {
       "type": "paragraph",
-      "text": "After discovery I send a short summary. It contains:"
+      "text": "After discovery, I want everyone to have a short document they can return to. It should not be a long technical report that nobody reads. It should be a clear summary of what we agreed to build and how we intend to build it."
     },
     {
       "type": "list",
       "style": "unordered",
       "items": [
-        "The outcome we agreed on.",
-        "What is included, and what is not.",
-        "The stages, and what you will see at the end of each.",
-        "The estimate for time and cost.",
-        "How we will communicate."
+        "The main outcome and project objectives.",
+        "The users and their most important tasks.",
+        "Features included in the agreed version.",
+        "Features explicitly excluded from that version.",
+        "Development stages and review points.",
+        "Estimated time, cost, and important assumptions.",
+        "How communication, feedback, and changes will work."
       ]
     },
     {
       "type": "paragraph",
-      "text": "I keep it short on purpose. A summary people actually read protects both sides better than a long document no one opens."
-    },
-    {
-      "type": "quote",
-      "text": "A clear no today is kinder than a vague yes that becomes a problem later."
+      "text": "This is also where I record decisions that could affect delivery. If the client must provide images, written content, product information, or access to an existing service, those responsibilities should be visible in the plan."
     },
     {
       "type": "heading",
@@ -126,32 +167,58 @@
     },
     {
       "type": "paragraph",
-      "text": "Building for other people taught me that unclear expectations cause more trouble than hard code. Scoping is how I turn a vague idea into a plan we can both check."
+      "text": "Building software for other people is not only a technical activity. It requires understanding a problem, asking useful questions, and making sure everyone has the same picture of the result. Good code cannot completely solve a project that began with unclear expectations."
     },
     {
       "type": "paragraph",
-      "text": "It does not remove every surprise. It removes the avoidable ones."
+      "text": "Scoping does not remove every surprise, and it does not mean that a project can never change. It creates a shared starting point. When something changes, there is a clear way to discuss its impact instead of relying on assumptions."
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Your next step"
+      "type": "quote",
+      "text": "A clear no today is kinder than a vague yes that becomes a problem later."
     },
     {
       "type": "paragraph",
       "children": [
         {
           "type": "text",
-          "text": "If you have an idea and want help turning it into a scoped plan, send me a short message. I will reply with questions, not a sales pitch. A first discovery call usually takes twenty minutes. You can "
+          "text": "If you want to learn more about writing clear requirements, the "
         },
         {
           "type": "link",
-          "text": "reach me here",
+          "text": "Atlassian guide to project requirements",
+          "url": "https://www.atlassian.com/agile/project-management/requirements"
+        },
+        {
+          "type": "text",
+          "text": " is a useful starting point. You can also read about "
+        },
+        {
+          "type": "link",
+          "text": "user stories",
+          "url": "https://www.atlassian.com/agile/project-management/user-stories"
+        },
+        {
+          "type": "text",
+          "text": " and how they help describe work from the user's perspective."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "text": "If you have an idea and want help turning it into a scoped plan, "
+        },
+        {
+          "type": "link",
+          "text": "send me a message",
           "url": "/contact"
         },
         {
           "type": "text",
-          "text": "."
+          "text": ". I would rather begin with a few useful questions than make promises before understanding the problem."
         }
       ]
     }
