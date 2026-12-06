@@ -1,36 +1,4 @@
 
 [
-  {
-    "id": "thin-spring-boot-controllers",
-    "title": "Why I Keep My Spring Boot Controllers Thin",
-    "excerpt": "A simple rule for cleaner Java code: controllers handle requests, services handle decisions. Here is how it works in practice.",
-    "category": "Spring Boot",
-    "date": "2025-01-15",
-    "readTime": "5 min read",
-    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80",
-    "contentUrl": "https://raw.githubusercontent.com/Asmat-Mengal/Portfolio-Data/main/posts/thin-spring-boot-controllers.json",
-    "featured": false
-  },
-  {
-    "id": "how-i-scope-a-project",
-    "title": "How I Scope a Project Before I Write Code",
-    "excerpt": "Most project problems start before the first line of code. This is the short process I use to agree on scope.",
-    "category": "Career",
-    "date": "2025-02-10",
-    "readTime": "5 min read",
-    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80",
-    "contentUrl": "https://raw.githubusercontent.com/Asmat-Mengal/Portfolio-Data/main/posts/how-i-scope-a-project.json",
-    "featured": true
-  },
-  {
-    "id": "server-components-nextjs",
-    "title": "Server Components in Next.js, Explained Simply",
-    "excerpt": "What changes when components render on the server, and when it is worth using them in a client project.",
-    "category": "React",
-    "date": "2025-03-05",
-    "readTime": "6 min read",
-    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&q=80",
-    "contentUrl": "https://raw.githubusercontent.com/Asmat-Mengal/Portfolio-Data/main/posts/server-components-nextjs.json",
-    "featured": true
-  }
+ 
 ]
